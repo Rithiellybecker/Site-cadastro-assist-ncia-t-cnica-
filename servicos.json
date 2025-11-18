@@ -1,0 +1,47 @@
+[
+    {
+        "descricao": "Troca de tela",
+        "valor": 250.0,
+        "cliente": "0& C:/Users/usu\u00e1rio/AppData/Local/Programs/Python/Python312/python.exe c:/Users/usu\u00e1rio/Desktop/cadastro/main.py/classes.py",
+        "data_servico": "2025-11-16 21:53:15.125283"
+    },
+    {
+        "descricao": "Troca de tela, original trincada com garantia",
+        "valor": 180.0,
+        "cliente": "Viviane alves",
+        "data_servico": "2025-11-16 21:54:46.846209"
+    },
+    {
+        "descricao": "Troca de tela Samsung A10 pe\u00e7a nova",
+        "valor": 250.0,
+        "cliente": "joaquin",
+        "data_servico": "2025-11-16 22:14:24.428550"
+    },
+    {
+        "descricao": "Troca de bateria Samsung A30",
+        "valor": 90.0,
+        "cliente": "marcos",
+        "data_servico": "2025-11-16 22:17:14.090593"
+    },
+    {
+        "descricao": "Troca de conector de carga Samsung A20",
+        "valor": 100.0,
+        "cliente": "Cleber",
+        "custo_servico": 0,
+        "data_servico": "2025-11-16 22:36:34.119815"
+    },
+    {
+        "descricao": "Troca de bateria Samsung A20",
+        "valor": 100.0,
+        "cliente": "Robson",
+        "custo_servico": 0,
+        "data_servico": "2025-11-16 22:38:26.829720"
+    },
+    {
+        "descricao": "Troca de bateria Samsung A10",
+        "valor": 100.0,
+        "cliente": "Cleverson",
+        "custo_servico": 35.0,
+        "data_servico": "2025-11-16 22:48:59.372335"
+    }
+]
